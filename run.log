@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1951 条
+  拿到 1934 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -37,17 +37,27 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5320 条
+  拿到 5311 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1259 / 7271 条符合关键词+地点
+过滤后 1248 / 7245 条符合关键词+地点
 
-★ 新职位 6 条
-  · Software Engineer, AI Adoption and Capabilities Portal — WEBSPARKS PTE. LTD.
-  · Junior AI / ML Engineer #10481 — ANRADUS PTE. LTD.
-  · Software Engineer — THE BOSTON SOFTWARE SOLUTIONS 
-  · Software Developer / Software Engineer #10123 — ANRADUS PTE. LTD.
-  · Software Engineer (C++/C#, Machine Automation) #76684 — ANRADUS PTE. LTD.
-  · Web and  Mobile application Developer (Node.js, Express.js,  — MCITS TECHNOLOGIES PTE. LTD.
+★ 新职位 26 条
+  · Cloud Infrastructure Engineer — ANTAS PTE. LTD.
+  · Cloud Infrastructure Engineer — ANTAS PTE. LTD.
+  · Cloud & Infrastructure Engineer — FRACTAL TECHNOLOGIES PTE. LTD.
+  · [MANY] Junior Cloud/DevOps Engineers (No Experience Required — TALENTSIS PTE. LTD.
+  · DevOps / SRE Engineer — FRACTAL TECHNOLOGIES PTE. LTD.
+  · DevSecOps Engineer (DevOps | CI/CD | IT Operations | up to $ — BGC GROUP PTE. LTD.
+  · Site Reliability Engineer (AI Infra) — RANDSTAD PTE. LIMITED
+  · AI Cloud Platform Engineer — RANDSTAD PTE. LIMITED
+  · Infrastructure Engineer — KOPI RECRUIT PTE. LTD.
+  · IT Infrastructure Engineer — IT&M (SG) PTE. LTD.
+  · IT Infra Engineer (Cloud/DevOps) — TALENTSIS PTE. LTD.
+  · AI / ML Engineer — FRACTAL TECHNOLOGIES PTE. LTD.
+  · Java developer — NEWTONE SERVICES PTE. LTD.
+  · Associate Software Engineer — OPTIMUM SOLUTIONS (SINGAPORE) 
+  · Software Engineer (Computer Vision/Vision Inspection, C++) — RECRUIT EXPERT PTE. LTD.
+  …另有 11 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
