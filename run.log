@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 2013 条
+  拿到 1965 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -37,29 +37,29 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5333 条
+  拿到 5352 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1304 / 7346 条符合关键词+地点
+过滤后 1264 / 7317 条符合关键词+地点
 
 (隐藏 1 条 政府与公共部门 岗位,仍入库)
 
-★ 新职位 100 条
-  · Cloud Engineer — EMPOWERNEX SOLUTIONS PTE. LTD.
-  · Cloud Engineer — ALTIN SOFTWARE PTE. LTD.
-  · AWS Cloud Engineer — WORLD PARTNERS SOLUTION PTE. L
-  · Cloud & Devops Engineer — THAKRAL ONE PTE. LTD.
-  · Cloud Infrastructure Engineer (Grafana, AIX, Terraform, AWS, — EVYONIC SOLUTIONS PTE. LTD.
-  · Cloud Infrastructure Engineer (Grafana, AIX, Terraform, AWS, — EVYONIC SOLUTIONS PTE. LTD.
-  · Platform Infrastructure Engineer (AWS) — SCIENTEC CONSULTING PTE. LTD.
-  · Cloud/DevOps Engineer (Many Positions/Permanent) — TALENTSIS PTE. LTD.
-  · [MANY] Junior Cloud/DevOps Engineers (No Experience Required — TALENTSIS PTE. LTD.
-  · Site Reliability engineer/Cloud Engineer — MANPOWER STAFFING SERVICES (SI
-  · DevOps Engineer — KRIS INFOTECH PTE. LTD.
-  · DevOps Engineer — CAPGEMINI SINGAPORE  PTE. LTD.
-  · DevOps Engineer — CAPGEMINI SINGAPORE  PTE. LTD.
-  · DevOps Engineer — MICHAEL PAGE INTERNATIONAL PTE
-  · DevOps Engineer — RAPSYS TECHNOLOGIES PTE. LTD.
-  …另有 85 条
+★ 新职位 63 条
+  · Cloud Engineer — COMBUILDER PTE LTD
+  · Cloud Engineer — APAR TECHNOLOGIES PTE. LTD.
+  · Cloud Infra Engineer - Contract — ZENITH INFOTECH (S) PTE LTD.
+  · Cloud Engineer (GCP) | Agency Contract | RYN — PERSOL SINGAPORE PTE. LTD.
+  · Cloud Engineer (AWS, Terraform, Kubernetes, CI/CD) — ARYAN SOLUTIONS PTE. LTD.
+  · AWS & DevSecOps Engineer (Ref 26005) — JOBLINE RESOURCES PTE. LTD.
+  · DevOps Engineer — NSEARCH GLOBAL PTE. LTD.
+  · DevOps Engineer — INNOWAVE TECH PTE. LTD.
+  · Urgent!!! Site Reliability Engineer (Kubernetes, Cloud) — TRUST RECRUIT PTE. LTD.
+  · Site Reliability Engineer( Java, Kafka, React & Middleware)  — ARANY TECHNOLOGIES PTE. LTD.
+  · Production Platform Engineer — MAKO APAC PTE. LTD.
+  · AI Infrastructure Engineer — RANDSTAD PTE. LIMITED
+  · Infrastructure Engineer (IT) — TALENTSIS PTE. LTD.
+  · Infrastructure Engineer / System Engineer (Contract) — STAR CAREER CONSULTING PTE. LT
+  · Infrastructure Engineer (Network) (Contract) — STAR CAREER CONSULTING PTE. LT
+  …另有 48 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
