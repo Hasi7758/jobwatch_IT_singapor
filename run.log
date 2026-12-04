@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1946 条
+  拿到 1999 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -25,9 +25,9 @@
   [OK] Okta (greenhouse)
   [OK] Palantir (lever)
   [OK] Motional (greenhouse)
-  [OK] NVIDIA (workday)
-  [OK] Salesforce (workday)
-  [OK] Adobe (workday)
+  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+  [失败] Salesforce (workday): HTTPError 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
+  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
   [失败] PayPal (workday): HTTPError 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
   [失败] Mastercard (workday): HTTPError 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
   [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
@@ -37,27 +37,27 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5506 条
+  拿到 5346 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1248 / 7452 条符合关键词+地点
+过滤后 1283 / 7345 条符合关键词+地点
 
-★ 新职位 68 条
-  · Cloud Engineer (AWS/AZURE) - (12 Months Agency Contract) — PERSOL SINGAPORE PTE. LTD.
-  · Azure Platform & Devops Infrastructure Engineer (Agency Cont — PERSOL SINGAPORE PTE. LTD.
-  · AWS & DevSecOps Engineer (Contract) — MANPOWER STAFFING SERVICES (SI
-  · DevOps Engineer — MICHAEL PAGE (PERSONNEL) PTE. 
-  · DevOps Engineer — EPS COMPUTER SYSTEMS PTE LTD
-  · DevOps Engineer — WEST — COMBUILDER PTE LTD
-  · Junior DevOps Engineer — FLINTEX CONSULTING PTE. LTD.
-  · DevOps & Platform Engineer | Azure, Kubernetes & GitOps — RANDSTAD PTE. LIMITED
-  · Site Reliability Engineer / SRE Specialist — REOLINK TECHNOLOGY PTE. LTD.
-  · Site Reliability Engineer (SRE) & Operations Engineer - 6 mo — MORGAN MCKINLEY PTE. LTD.
-  · Systems Engineer | Site Reliability (Cloud, CI/CD) — INTELLIVISION TECHNOLOGY PTE. 
-  · Power Platform Engineer (Public Sector) — WEBSPARKS PTE. LTD.
-  · Infrastructure Engineer (Network) (Contract) — STAR CAREER CONSULTING PTE. LT
-  · Junior Nutanix Infrastructure Engineer — TROYTECH INTERNATIONAL CONSULT
-  · Infrastructure Engineer (Patch Management) — U3 SOLUTIONS PTE. LTD.
-  …另有 53 条
+★ 新职位 46 条
+  · Cloud Engineer — DEEEPLABS PTE. LTD.
+  · Cloud Engineer — ALLIED SEARCH PTE. LTD.
+  · [T04] Cloud Engineer (Open to fresher) - Permanent Role — TALENTSIS PTE. LTD.
+  · DevOps Engineer (Microsoft Power Platform) — CMC-APAC PRIVATE LIMITED
+  · Remote DevOps Engineer — I-CONSULT TECH PTE. LTD.
+  · [T04] DevOps Engineer (Kubernetes) - Permanent Role — TALENTSIS PTE. LTD.
+  · AI Platform Engineer (Azure) — JONDAVIDSON PTE. LTD.
+  · Infrastructure Engineer (IT) — RECRUIT EXPRESS PTE LTD
+  · IT Infrastructure Engineer — TALENTVIS SINGAPORE PTE. LTD.
+  · IT Infrastructure Engineer (System Administration) — AVENSYS CONSULTING PTE. LTD.
+  · IT Infrastructure Engineer — AALUDRA TECH SOLUTIONS PTE. LT
+  · IT Infrastructure Engineer (Desktop Consultant) — RAPSYS TECHNOLOGIES PTE. LTD.
+  · Software Engineer (AI Platform) — SYMATICS TECHNOLOGY PTE. LTD.
+  · AI Engineer (Agent) — PENTAS VISION PTE. LTD.
+  · AI Engineer (Generative AI & LLM Agents) New Headcount — WILD DYNASTY PTE. LTD.
+  …另有 31 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
