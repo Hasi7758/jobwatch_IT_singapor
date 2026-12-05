@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1999 条
+  拿到 1945 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -37,27 +37,29 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5346 条
+  拿到 5320 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1283 / 7345 条符合关键词+地点
+过滤后 1241 / 7265 条符合关键词+地点
 
-★ 新职位 46 条
-  · Cloud Engineer — DEEEPLABS PTE. LTD.
-  · Cloud Engineer — ALLIED SEARCH PTE. LTD.
-  · [T04] Cloud Engineer (Open to fresher) - Permanent Role — TALENTSIS PTE. LTD.
-  · DevOps Engineer (Microsoft Power Platform) — CMC-APAC PRIVATE LIMITED
-  · Remote DevOps Engineer — I-CONSULT TECH PTE. LTD.
-  · [T04] DevOps Engineer (Kubernetes) - Permanent Role — TALENTSIS PTE. LTD.
-  · AI Platform Engineer (Azure) — JONDAVIDSON PTE. LTD.
-  · Infrastructure Engineer (IT) — RECRUIT EXPRESS PTE LTD
-  · IT Infrastructure Engineer — TALENTVIS SINGAPORE PTE. LTD.
-  · IT Infrastructure Engineer (System Administration) — AVENSYS CONSULTING PTE. LTD.
-  · IT Infrastructure Engineer — AALUDRA TECH SOLUTIONS PTE. LT
-  · IT Infrastructure Engineer (Desktop Consultant) — RAPSYS TECHNOLOGIES PTE. LTD.
-  · Software Engineer (AI Platform) — SYMATICS TECHNOLOGY PTE. LTD.
-  · AI Engineer (Agent) — PENTAS VISION PTE. LTD.
-  · AI Engineer (Generative AI & LLM Agents) New Headcount — WILD DYNASTY PTE. LTD.
-  …另有 31 条
+(隐藏 1 条 政府与公共部门 岗位,仍入库)
+
+★ 新职位 22 条
+  · Cloud Engineer (AWS/Azure) — SCIENTEC CONSULTING PTE. LTD.
+  · Cloud Engineer (OCP, OVN-Kubernetes, ODF, Argo CD) — EXASOFT CONSULTING PTE. LTD.
+  · Cloud Engineer (OCP, OVN-Kubernetes, ODF, Argo CD) — EVYONIC SOLUTIONS PTE. LTD.
+  · Cloud Infra Engineer - Multiple Openings — TALENTSIS PTE. LTD.
+  · DevOps Engineer (AWS / Kubernetes) — SCIENTEC CONSULTING PTE. LTD.
+  · Platform Engineer(OCP, Istio, Argo CD, Ansible Automation) — EVYONIC SOLUTIONS PTE. LTD.
+  · Platform Engineer(OCP, Istio, Argo CD, Ansible Automation) — EXASOFT CONSULTING PTE. LTD.
+  · IT Infrastructure Engineer - A26486 — ACTIVATE INTERACTIVE PTE LTD
+  · GenAI Software Engineer (Python / AWS Bedrock) — SCIENTEC CONSULTING PTE. LTD.
+  · AI Developer (Full Stack) Phython — K.U.S HOLDINGS (S) PTE LTD
+  · Software Engineer - A26479 — ACTIVATE INTERACTIVE PTE LTD
+  · SOFTWARE ENGINEER — TALENTWORKZ PTE. LTD.
+  · Software Engineer (Full Stack) — YOLO TECHNOLOGY PTE. LTD.
+  · Software Engineer (Java, React, AWS) — EPAM SYSTEMS PTE. LTD.
+  · Security Software Engineer #PN — HAYS SPECIALIST RECRUITMENT PT
+  …另有 7 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
