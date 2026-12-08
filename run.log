@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1864 条
+  拿到 1939 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -27,37 +27,37 @@
   [OK] Motional (greenhouse)
   [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
-  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+  [OK] Adobe (workday)
   [失败] PayPal (workday): HTTPError 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
   [失败] Mastercard (workday): HTTPError 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
-  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
-  [失败] HP (workday): HTTPError 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs
+  [OK] Intel (workday)
+  [OK] HP (workday)
   [失败] Dyson (workday): HTTPError 429 Client Error: Too Many Requests for url: https://dyson.wd3.myworkdayjobs.com/wday/cxs/dyson/Dyson_Careers/jobs
   [OK] SAP (successfactors)
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5351 条
+  拿到 5400 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1199 / 7215 条符合关键词+地点
+过滤后 1252 / 7339 条符合关键词+地点
 
-★ 新职位 18 条
-  · Cloud & DevOps Engineer — EXCELTECH COMPUTERS PTE. LTD.
-  · SRE Engineer — ELLIOTT MOSS CONSULTING PTE. L
-  · AI/ML Engineer — OPERVA AI PTE. LTD.
-  · AI Engineer - Semiconductor MNC — PEOPLE PROFILERS PTE. LTD.
-  · Junior AI / ML Engineer #10481 — ANRADUS PTE. LTD.
-  · Software Engineer — DZH INTERNATIONAL PTE. LTD.
-  · Software Engineer II, Machine Learning Platform — AIRWALLEX (SINGAPORE) PTE. LTD
-  · Software Developer / Software Engineer #10123 — ANRADUS PTE. LTD.
-  · Full Stack Software Engineer — KNOVEL ENGINEERING PTE. LTD.
-  · Founding Software Engineer — FORGETTABLE PTE. LTD.
-  · Software Engineer (C++/C#, Machine Automation) #76684 — ANRADUS PTE. LTD.
-  · Application Developer (.Net) — ACTIVANTS PTE LTD
-  · Software / Full Stack Engineer (Web Applications) — INTUIT RECRUITMENT PTE. LTD.
-  · Frontend / Full Stack Engineer — INTUIT RECRUITMENT PTE. LTD.
-  · Full Stack Developer — ELLIOTT MOSS CONSULTING PTE. L
-  …另有 3 条
+★ 新职位 87 条
+  · Cloud Engineer — VUI SYSTEMS PTE. LTD.
+  · Cloud Engineer — TECHCOM SOLUTIONS (SINGAPORE) 
+  · Software Engineer - Cloud (Python with AWS) — PERCEPT SOLUTIONS PTE. LTD.
+  · Cloud Infrastructure & DevOps Automation Engineer — KRYJAS PRIVATE LIMITED
+  · Cloud Engineer (Entry-Level / Open to Fresh Graduates) — TALENTSIS PTE. LTD.
+  · Cloud Engineer (No Experience Required / Fresh Graduates Wel — TALENTSIS PTE. LTD.
+  · Cloud Engineer (Public Sector) - 1 Year Contract — XTREMAX PTE. LTD.
+  · DevOps Engineer — VANGUARD SOFTWARE PTE. LTD.
+  · DevOps Engineer — R SYSTEMS (SINGAPORE) PTE LIMI
+  · DevOps Engineer — INFOCEPTS PTE. LTD.
+  · DevOps Engineer — KYNDRYL (SINGAPORE) PTE. LTD.
+  · DevOps Engineer - #1877 — JOBSTER PRIVATE LTD.
+  · Devops Engineer — INFINITE COMPUTER SOLUTIONS PT
+  · Junior DevOps Engineer — FLINTEX CONSULTING PTE. LTD.
+  · Infrastructure / DevOps Support Engineer — LYNEER CORP (SINGAPORE) PTE. L
+  …另有 72 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
