@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1918 条
+  拿到 1857 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -37,27 +37,27 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5335 条
+  拿到 5343 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1231 / 7253 条符合关键词+地点
+过滤后 1178 / 7200 条符合关键词+地点
 
-★ 新职位 61 条
-  · Cloud Engineer — SERVPRO PTE. LTD.
-  · Cloud Engineer (Google Cloud Platform) — KRYJAS PRIVATE LIMITED
-  · Systems/Hybrid Cloud Engineer — STARHUB LTD.
-  · Cloud Engineer (Fresher/ Entry Level) — TALENTSIS PTE. LTD.
-  · Devops Engineer — ADECCO PERSONNEL PTE LTD
-  · Devops Engineer — TRINITY HR SOLUTIONS PTE. LTD.
-  · Engineer, Software Engineering (DevOps) — ASM FRONT-END MANUFACTURING SI
-  · DevOps Engineer (Fresher/ Entry Level) — TALENTSIS PTE. LTD.
-  · System Engineer (Infrastructure, Cloud & DevOps) — NEWTONE CONSULTING PTE. LTD.
-  · Platform Infrastructure Engineer (DevOps) — OPTIMUM SOLUTIONS (SINGAPORE) 
-  · Site Reliability Engineer (SRE) — UNITECH CONSULTING PTE. LTD.
-  · Site Reliability Engineer (SRE) — UNITECH DATA LAB PTE. LTD.
-  · Platform Engineer — INF LIGHTYEAR SINGAPORE PTE. L
-  · Platform Engineer — BUSINESS EDGE PERSONNEL SERVIC
-  · Infrastructure Engineer — CRIMSONLOGIC PTE LTD
-  …另有 46 条
+★ 新职位 16 条
+  · Cloud DevOps Engineer / AWS — SCIENTEC CONSULTING PTE. LTD.
+  · DevOps Engineer (1 Year Contract) — MORGAN MCKINLEY PTE. LTD.
+  · Full Stack DevOps Engineer — EPERGNE SOLUTIONS PTE. LTD.
+  · Platform SRE Engineer — INF LIGHTYEAR SINGAPORE PTE. L
+  · AI Platform Engineer*** — ETHOS SEARCH ASSOCIATES PTE. L
+  · Software Engineer  (Newgen) — PERSOL SINGAPORE PTE. LTD.
+  · Software Engineer - #1894 — JOBSTER PRIVATE LTD.
+  · Software Engineer - A26493 — ACTIVATE INTERACTIVE PTE LTD
+  · Software Engineer (Java / Spring Boot) — SCIENTEC CONSULTING PTE. LTD.
+  · Software Developer #83456 — ANRADUS PTE. LTD.
+  · Day 2 Software Engineer (No Exp required) AMK — MAESTRO HUMAN RESOURCE PTE. LT
+  · Java Developer — SYSVALENT PTE. LTD.
+  · Software Engineer II, Agentic Factory and Operations Softwar — AMPERESAND PTE. LTD.
+  · Software Engineer (AWS CloudFormation / .Net) — PERSOL SINGAPORE PTE. LTD.
+  · Outsystems Developer — PERSOL SINGAPORE PTE. LTD.
+  …另有 1 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
