@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1850 条
+  拿到 1863 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -13,7 +13,9 @@
   [OK] GitLab (greenhouse)
   [失败] Micron (workday): HTTPError 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs
   [失败] GlobalFoundries (workday): HTTPError 429 Client Error: Too Many Requests for url: https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs
+  [Phenom:AMD] ConnectTimeout
   [OK] AMD (phenom)
+  [Phenom:Keysight] ConnectTimeout
   [OK] Keysight (phenom)
   [OK] Western Digital (smartrecruiters)
   [OK] Coinbase (greenhouse)
@@ -37,27 +39,27 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5324 条
+  拿到 5145 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1184 / 7174 条符合关键词+地点
+过滤后 1182 / 7008 条符合关键词+地点
 
-★ 新职位 32 条
-  · Cloud engineer — LIQUID GROUP PTE. LTD.
-  · Cloud operations engineer — LIQUID GROUP PTE. LTD.
-  · Cloud Infrastructure & SRE Engineer — HURELAX PTE. LTD.
-  · Azure Platform Engineer — SCIENTEC CONSULTING PTE. LTD.
-  · DevOps Engineer — INFOCEPTS PTE. LTD.
-  · Backend Software Engineer (SRE) - Cloud Infrastructure — BYTEDANCE PTE. LTD.
-  · Software Platform Engineer – Quantum Platform — KEYSIGHT TECHNOLOGIES SINGAPOR
-  · Infrastructure Engineer (Cyberark) — QUESS SELECTION & SERVICES PTE
-  · Wintel Infrastructure Engineer — U3 SOLUTIONS PTE. LTD.
-  · [0580] Network & IT Infrastructure Engineer [NOC/SOC | L2 Ne — THE SUPREME HR ADVISORY PTE. L
-  · Junior AI Engineer — PC PARTNER TECHNOLOGY PTE. LIM
-  · Software Engineer, AI-Assisted Engineering — NTT SINGAPORE PTE. LTD.
-  · Software Engineer in Machine Learning Infra - Recommendation — BYTEDANCE PTE. LTD.
-  · Software Engineer in Machine Learning Infra, Recommendation  — BYTEDANCE PTE. LTD.
-  · Advanced Software Engineer — PARADIGM CONNECT ASIA PTE. LTD
-  …另有 17 条
+★ 新职位 67 条
+  · Cloud Engineer — PARKAR DIGITAL PTE. LTD.
+  · Cloud Engineer — EAZY PTE. LTD.
+  · Software Engineer, Cloud/DevOps — OKBL PTE. LTD.
+  · DevOps / Cloud Engineer — ADOMITA TECHNOLOGIES PTE. LTD.
+  · DevOps / Cloud Engineer — RAPSYS TECHNOLOGIES PTE. LTD.
+  · DevOps Engineer — INNOVATIQ TECHNOLOGIES PTE. LT
+  · Junior DevOps Engineer — FLINTEX CONSULTING PTE. LTD.
+  · DevOps Engineer /Automation Engineer_contract — NTT SINGAPORE PTE. LTD.
+  · DevOps Platform Support Engineer — ALEPH PTE. LTD.
+  · Remote DevOps Engineer — I-CONSULT TECH PTE. LTD.
+  · Site Reliability Engineer II — F5 NETWORKS SINGAPORE PTE LTD
+  · Platform Engineer I — CLOUDERA SINGAPORE PTE. LTD.
+  · Infrastructure/Platform Engineer — ZENITH INFOTECH (S) PTE LTD.
+  · Infrastructure Engineer — QUESS SELECTION & SERVICES PTE
+  · IT Infrastructure Engineer — IT&M (SG) PTE. LTD.
+  …另有 52 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
