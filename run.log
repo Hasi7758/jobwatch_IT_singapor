@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1842 条
+  拿到 1783 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -42,24 +42,12 @@
   拿到 5137 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1167 / 6979 条符合关键词+地点
+过滤后 1131 / 6920 条符合关键词+地点
 
-★ 新职位 63 条
-  · Cloud Engineer — NXGEN ASIA PTE. LTD.
-  · CLOUD ENGINEER — ELEC-PRO TECHNOLOGY PTE. LTD.
-  · [T04] Cloud Engineer (Open to fresher) - Permanent Role — TALENTSIS PTE. LTD.
-  · Devops Engineer — IRTISH CONSULTING PTE. LTD.
-  · DevOps (DevSecOps) Engineer — ASCEND ASIA CORPORATE SERVICES
-  · DevOps and Red Hat OpenShift Platform Engineer — EXASOFT PTE. LTD.
-  · [T07] DevOps Engineer (PERM) - Open to Fresh Graduates — TALENTSIS PTE. LTD.
-  · Site Reliability Engineer - Applied Machine Learning Engine  — BYTEDANCE PTE. LTD.
-  · Site Reliability Engineer - Machine Learning Systems (Singap — BYTEDANCE PTE. LTD.
-  · Site Reliability Engineer, Applied Machine Learning Engine ( — BYTEDANCE PTE. LTD.
-  · Site Reliability Engineer, Machine Learning Systems - Singap — BYTEDANCE PTE. LTD.
-  · ICT Infrastructure Engineer (Communications & Network Operat — ALPHAEUS PTE. LTD.
-  · IT Infrastructure Engineer (VMware, Hyper-V) — TRUST RECRUIT PTE. LTD.
-  · Machine Learning Storage Infrastructure Engineer — BYTEDANCE PTE. LTD.
-  · Digital Infrastructure Engineer (Up to $4000 / 5 days / Pion — JOB EXPRESS SERVICES PTE. LTD.
-  …另有 48 条
+★ 新职位 4 条
+  · Machine Learning Engineer — WINGFIN SINGAPORE PTE. LTD.
+  · Software Engineer — MAXIFY PTE. LTD.
+  · Java Software Engineer (Oracle PL/ SQL) — PERSOL SINGAPORE PTE. LTD.
+  · Financial Institution/Banking: Full stack developer (Python/ — THE RESOLUTE HUNTER PTE. LTD.
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
