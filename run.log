@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1784 条
+  拿到 1780 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -27,39 +27,39 @@
   [OK] Okta (greenhouse)
   [OK] Palantir (lever)
   [OK] Motional (greenhouse)
-  [OK] NVIDIA (workday)
+  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
-  [OK] Adobe (workday)
-  [OK] PayPal (workday)
-  [OK] Mastercard (workday)
-  [OK] Intel (workday)
-  [OK] HP (workday)
+  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+  [失败] PayPal (workday): HTTPError 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
+  [失败] Mastercard (workday): HTTPError 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
+  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+  [失败] HP (workday): HTTPError 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs
   [失败] Dyson (workday): HTTPError 429 Client Error: Too Many Requests for url: https://dyson.wd3.myworkdayjobs.com/wday/cxs/dyson/Dyson_Careers/jobs
   [OK] SAP (successfactors)
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5405 条
+  拿到 5124 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1137 / 7189 条符合关键词+地点
+过滤后 1125 / 6904 条符合关键词+地点
 
-★ 新职位 63 条
-  · Cloud Engineer — WPH DIGITAL PTE. LTD.
-  · Devops/Cloud Engineer. — TEKISHUB CONSULTING SERVICES P
-  · Cloud Infrastructure Engineer (Azure) — TRUST RECRUIT PTE. LTD.
-  · Platform Engineer (Cloud & DevSecOps) — KERRY CONSULTING PTE. LTD.
-  · Software & DevOps Engineer (Fresh Graduate Welcome) — TALENTSIS PTE. LTD.
-  · Remote DevOps Engineer — I-CONSULT TECH PTE. LTD.
-  · Onsite DevOps Engineer (Defence Project) — DELTEQ PTE LTD
-  · Production Support Engineer / Site Reliability Engineer – Ba — MORGAN MCKINLEY PTE. LTD.
-  · Platform engineer — SOLDERFIELD RESOURCES PTE. LTD
-  · Kong API Platform Engineer — EPERGNE SOLUTIONS PTE. LTD.
-  · Power Apps / Power Platform Engineer — CMC-APAC PRIVATE LIMITED
-  · IT Infrastructure Engineer (Fresh Graduates Welcome) — TALENTSIS PTE. LTD.
-  · AI Engineer — COBO SINGAPORE PTE. LTD.
-  · AI Engineer — CONSENSUS AI TECHNOLOGY PTE. L
-  · Software Engineer AI — AMBITION GROUP SINGAPORE PTE. 
-  …另有 48 条
+★ 新职位 56 条
+  · Systems & Cloud Engineer — FULLERTON HEALTHCARE GROUP PTE
+  · Cloud Engineer (No Experience Required / Fresh Graduates Wel — TALENTSIS PTE. LTD.
+  · [MANY] Junior Cloud/ DevOps Engineers (No Experience Require — TALENTSIS PTE. LTD.
+  · DevOps Engineer (Entry Level / Junior) — TALENTSIS PTE. LTD.
+  · DevOps / System Engineer (Fresh Grads Welcomed) — HELIUS TECHNOLOGIES PTE. LTD.
+  · Graduate Cloud Infrastructure/DevOps Engineer (Fresh Graduat — TALENTSIS PTE. LTD.
+  · Site Reliability Engineer (SRE) – Multiple Opportunities, Te — DADACONSULTANTS PTE. LTD.
+  · Kong API Platform Engineer (Middleware Engineer) — U3 INFOTECH PTE. LTD.
+  · IT Infrastructure Engineer (contract) — TANGSPAC SEARCH PRIVATE LIMITE
+  · Infrastructure Engineer (IT) — TALENTSIS PTE. LTD.
+  · Infrastructure Engineer — QUESS SELECTION & SERVICES PTE
+  · AI Engineer — SIMPLIFYNEXT PTE. LTD.
+  · AI Engineer — AVENSYS CONSULTING PTE. LTD.
+  · AI Application Engineer — SYSTEMS ON SILICON MANUFACTURI
+  · AI Engineer (Permanent) — TALENTSIS PTE. LTD.
+  …另有 41 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
