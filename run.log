@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1721 条
+  拿到 1659 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -39,27 +39,19 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5356 条
+  拿到 5349 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1092 / 7077 条符合关键词+地点
+过滤后 1047 / 7008 条符合关键词+地点
 
-★ 新职位 27 条
-  · Junior DevOps Engineer — FLINTEX CONSULTING PTE. LTD.
-  · Security Infrastructure Engineer — DUOTECH PTE. LTD.
-  · ICT Infrastructure Engineer — ALPHAEUS PTE. LTD.
-  · Infrastructure Engineer (HSM Infrastructure Migration Specia — ENCORA TECHNOLOGIES PTE. LTD.
-  · AI Engineer*** — ETHOS SEARCH ASSOCIATES PTE. L
-  · AI Engineer - #1927 — JOBSTER PRIVATE LTD.
-  · AI Engineer (contract) — NSEARCH GLOBAL PTE. LTD.
-  · AI Engineer — MULTIMEDIA ENGINEERING PTE LTD
-  · Software Engineer - #1923 — JOBSTER PRIVATE LTD.
-  · Software Engineer - #1929 — JOBSTER PRIVATE LTD.
-  · Software Engineer  - #1926 — JOBSTER PRIVATE LTD.
-  · TEST & SOFTWARE ENGINEER — SMARTFLEX TECHNOLOGY PTE LTD
-  · Software Engineer II — PROXIMA BETA PTE. LIMITED
-  · Software Engineer (Java) — ELLIOTT MOSS CONSULTING PTE. L
-  · GenAI Software Engineer — WE-PLUS PTE. LTD.
-  …另有 12 条
+★ 新职位 8 条
+  · AI Full Stack Engineer (Garena) — GARENA ONLINE PRIVATE LIMITED
+  · Software Developer (Java) — STEENBOK PTE LTD
+  · Software Developer #83456 — ANRADUS PTE. LTD.
+  · Software Engineer II, Risk Platform — AIRWALLEX (SINGAPORE) PTE. LTD
+  · Fullstack Engineer (AI Platform) — PERSOL SINGAPORE PTE. LTD.
+  · Software Engineer (Front end) — ALIGN RECRUITMENT PTE. LTD.
+  · Software Engineer (SalesForce) — UFINITY PTE LTD
+  · C# / .NET Application Developer (Banking Domain) — SMART INFORMATION MANAGEMENT S
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
