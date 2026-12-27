@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1659 条
+  拿到 1614 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -27,31 +27,39 @@
   [OK] Okta (greenhouse)
   [OK] Palantir (lever)
   [OK] Motional (greenhouse)
-  [OK] NVIDIA (workday)
+  [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
-  [OK] Adobe (workday)
-  [OK] PayPal (workday)
-  [OK] Mastercard (workday)
-  [OK] Intel (workday)
-  [OK] HP (workday)
+  [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+  [失败] PayPal (workday): HTTPError 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
+  [失败] Mastercard (workday): HTTPError 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
+  [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
+  [失败] HP (workday): HTTPError 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs
   [失败] Dyson (workday): HTTPError 429 Client Error: Too Many Requests for url: https://dyson.wd3.myworkdayjobs.com/wday/cxs/dyson/Dyson_Careers/jobs
   [OK] SAP (successfactors)
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5349 条
+  拿到 5088 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1047 / 7008 条符合关键词+地点
+过滤后 1018 / 6702 条符合关键词+地点
 
-★ 新职位 8 条
-  · AI Full Stack Engineer (Garena) — GARENA ONLINE PRIVATE LIMITED
-  · Software Developer (Java) — STEENBOK PTE LTD
-  · Software Developer #83456 — ANRADUS PTE. LTD.
-  · Software Engineer II, Risk Platform — AIRWALLEX (SINGAPORE) PTE. LTD
-  · Fullstack Engineer (AI Platform) — PERSOL SINGAPORE PTE. LTD.
-  · Software Engineer (Front end) — ALIGN RECRUITMENT PTE. LTD.
-  · Software Engineer (SalesForce) — UFINITY PTE LTD
-  · C# / .NET Application Developer (Banking Domain) — SMART INFORMATION MANAGEMENT S
+★ 新职位 16 条
+  · AI Cloud Platform Engineer | Kubernetes & ML Infrastructure — RANDSTAD PTE. LIMITED
+  · AI Engineer — CARECAM PTE. LTD.
+  · SOFTWARE ENGINEER — SEMICONDUCTOR TECHNOLOGIES & I
+  · SOFTWARE ENGINEER — SEMICONDUCTOR TECHNOLOGIES & I
+  · Software Engineer /Assistant — YAMAZAKI MAZAK SINGAPORE PTE L
+  · Software Engineer (PC-based) | Up till $5,000 — RECRUIT NOW SINGAPORE PTE. LTD
+  · Full Stack/ Software Engineer (Web Applications) — INTUIT RECRUITMENT PTE. LTD.
+  · Frontend / Full Stack Engineer — INTUIT RECRUITMENT PTE. LTD.
+  · Full Stack Engineer (AI experience required) — INTUIT RECRUITMENT PTE. LTD.
+  · C# Software Engineer — STARRY RECRUITMENT PTE. LTD.
+  · Financial Institution/Banking: Full stack developer (Python/ — THE RESOLUTE HUNTER PTE. LTD.
+  · Mobile Software Engineer (Android & AR/VR) — SCIENTEC CONSULTING PTE. LTD.
+  · SharePoint Software Engineer — HELIUS TECHNOLOGIES PTE. LTD.
+  · Software Engineer-ServiceNow — AALUDRA TECH SOLUTIONS PTE. LT
+  · Cybersecurity and Software Engineer (Ref 26681) — JOBLINE RESOURCES PTE. LTD.
+  …另有 1 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
