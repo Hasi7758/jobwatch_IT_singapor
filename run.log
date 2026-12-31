@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1633 条
+  拿到 1594 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -39,29 +39,27 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5071 条
+  拿到 5061 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1023 / 6704 条符合关键词+地点
+过滤后 1002 / 6655 条符合关键词+地点
 
-(隐藏 1 条 政府与公共部门 岗位,仍入库)
-
-★ 新职位 35 条
-  · Cloud Engineer — ARISTON SERVICES PTE. LTD.
-  · [ST Engineering] Cloud Engineer -z — KOPI RECRUIT PTE. LTD.
-  · Cloud DevOps Engineer — RECRUIT EXPRESS PTE LTD
-  · Network Infrastructure Engineer (Maritime) — DIRECT SEARCH ASIA PTE. LTD.
-  · AI Engineer — TAIDII PTE. LTD.
-  · AI Engineer — COGNIZANT TECHNOLOGY SOLUTIONS
-  · AI Engineer #JTL — RECRUIT EXPRESS PTE LTD
-  · Applied AI Engineer (Agentic AI & ML) — FLINTEX CONSULTING PTE. LTD.
-  · M02 - ML/AI Engineer (FAM) — FPT ASIA PACIFIC PTE. LTD.
-  · Full‑Stack Applied AI Engineer (Agentic AI) — FLINTEX CONSULTING PTE. LTD.
-  · Machine Learning Engineer — CGG SERVICES (SINGAPORE) PTE. 
-  · AI Developer 2 — ILLUMINA INTERNATIONAL GENOMIC
-  · Software Engineer — ALIGN RECRUITMENT PTE. LTD.
-  · Software Engineer — ACTIVATE INTERACTIVE PTE LTD
-  · Software Engineer (C++/C#, Machine Automation) #76684 — ANRADUS PTE. LTD.
-  …另有 20 条
+★ 新职位 47 条
+  · Cloud Engineer — KOPI RECRUIT PTE. LTD.
+  · [T04] DevOps Engineer (Kubernetes) - Permanent Role — TALENTSIS PTE. LTD.
+  · Cloud Site Reliability Engineer — SINGAPORE POOLS (PRIVATE) LIMI
+  · Network Infrastructure Engineer (Cisco Networking & Voice) — ALPHAEUS PTE. LTD.
+  · AI Engineer — MERIDIAN & SATURN CAPITAL PTE.
+  · AI Application Engineer — COGNIZANT TECHNOLOGY SOLUTIONS
+  · Junior AI / ML Engineer #10481 — ANRADUS PTE. LTD.
+  · Software Engineer — VICTORIA FACELIFT PTE. LTD.
+  · Software Engineer — WSH EXPERTS PTE. LTD.
+  · Software Engineer — 10X AI TECHNOLOGY PTE. LTD.
+  · Software Engineer — LTM LIMITED SINGAPORE BRANCH
+  · Software Developer — HASHOPTIMA PTE. LTD.
+  · Software Developer — IN COMMODITIES SG PTE. LTD.
+  · Software Engineer - JY — PASONA SINGAPORE PTE. LTD.
+  · Software Engineer (Java) — NEWTONE CONSULTING PTE. LTD.
+  …另有 32 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
