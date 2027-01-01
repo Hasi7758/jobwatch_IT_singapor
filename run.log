@@ -1,5 +1,5 @@
 抓取 MyCareersFuture…
-  拿到 1594 条
+  拿到 1535 条
 抓取公司 ATS…
   [OK] GovTech Singapore (greenhouse)
   [OK] Grab (smartrecruiters)
@@ -30,7 +30,7 @@
   [失败] NVIDIA (workday): HTTPError 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
   [OK] Salesforce (workday)
   [失败] Adobe (workday): HTTPError 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
-  [失败] PayPal (workday): HTTPError 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs
+  [OK] PayPal (workday)
   [失败] Mastercard (workday): HTTPError 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
   [失败] Intel (workday): HTTPError 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
   [失败] HP (workday): HTTPError 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs
@@ -39,27 +39,27 @@
   [OK] Infineon (successfactors)
   [OK] Continental / Aumovio (smartrecruiters)
   [OK] Carl Zeiss (lever)
-  拿到 5061 条
+  拿到 5095 条
 丢弃过期职位 1 条(发布超过 365 天)
 
-过滤后 1002 / 6655 条符合关键词+地点
+过滤后 969 / 6630 条符合关键词+地点
 
-★ 新职位 47 条
-  · Cloud Engineer — KOPI RECRUIT PTE. LTD.
-  · [T04] DevOps Engineer (Kubernetes) - Permanent Role — TALENTSIS PTE. LTD.
-  · Cloud Site Reliability Engineer — SINGAPORE POOLS (PRIVATE) LIMI
-  · Network Infrastructure Engineer (Cisco Networking & Voice) — ALPHAEUS PTE. LTD.
-  · AI Engineer — MERIDIAN & SATURN CAPITAL PTE.
-  · AI Application Engineer — COGNIZANT TECHNOLOGY SOLUTIONS
-  · Junior AI / ML Engineer #10481 — ANRADUS PTE. LTD.
-  · Software Engineer — VICTORIA FACELIFT PTE. LTD.
-  · Software Engineer — WSH EXPERTS PTE. LTD.
-  · Software Engineer — 10X AI TECHNOLOGY PTE. LTD.
-  · Software Engineer — LTM LIMITED SINGAPORE BRANCH
-  · Software Developer — HASHOPTIMA PTE. LTD.
-  · Software Developer — IN COMMODITIES SG PTE. LTD.
-  · Software Engineer - JY — PASONA SINGAPORE PTE. LTD.
-  · Software Engineer (Java) — NEWTONE CONSULTING PTE. LTD.
-  …另有 32 条
+★ 新职位 35 条
+  · Cloud Engineer -x — KOPI RECRUIT PTE. LTD.
+  · Azure Cloud Ops Engineer — TROYTECH INTERNATIONAL CONSULT
+  · Cloud & DevOps Engineer | SRE & Platform — REOLINK TECHNOLOGY PTE. LTD.
+  · [T04] Cloud Engineer (Open to fresher) - Permanent Role — TALENTSIS PTE. LTD.
+  · Junior DevOps Engineer — FLINTEX CONSULTING PTE. LTD.
+  · AI ENGINEER — PIXEL AUTOMATION PTE. LTD.
+  · AI Engineer — RAPSYS TECHNOLOGIES PTE. LTD.
+  · AI/ML Engineer — TEMUS PTE. LTD.
+  · Full Stack AI Engineer — RAPSYS TECHNOLOGIES PTE. LTD.
+  · [T04] Machine Learning Engineer (ML) - Permanent Role — TALENTSIS PTE. LTD.
+  · Software engineer — LINKTRIX CONSULTANTS PTE. LTD.
+  · Java Software Engineer — ZENITH INFOTECH (S) PTE LTD.
+  · Software Developer(Platform operation) — ZENTACT SYSTEMS PTE. LTD.
+  · Software Engineer (Backend-focused) — INTERNET SHARING PTE. LTD.
+  · Software Developer #dl — HAYS SPECIALIST RECRUITMENT PT
+  …另有 20 条
 
 报告已生成: /home/runner/work/jobwatch_IT_singapor/jobwatch_IT_singapor/digest.html
